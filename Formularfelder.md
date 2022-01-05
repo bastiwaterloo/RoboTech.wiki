@@ -8,6 +8,8 @@
 
 ### Zu Beginn
 
+**KundenID**
+
 **Kundenart** | Dropdown(enum) | [Privatkunde, Geschäftskunde(d)]
 
 **Name** | String
@@ -56,6 +58,8 @@
 ### Angebotserstellung
 
 > Hier ist die Frage, wie man die Artikel konkret anzeigen möchte, also ob man das in einem Feld macht oder für (Artikelname, Artikelpreis, Artikelmenge und Artikelbeschreibung) extra Felder macht.
+
+**AngebotsID**
 
 **Artikelname** | String
 
