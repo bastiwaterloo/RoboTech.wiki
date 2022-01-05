@@ -69,9 +69,9 @@
 
 **Artikelbeschreibung** | Long
 
-**Grundpreis(€)** | Long
+**Angebotspreis(€)** | Long
 
-**Preis abzgl. Rabatt(€)** | Long
+**Angebotspreis abzgl. Rabatt(€)** | Long
 
 
 ***
