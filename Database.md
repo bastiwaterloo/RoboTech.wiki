@@ -1,1 +1,1 @@
-![DB Modell](https://github.com/bastiwaterloo/RoboCorp/blob/master/DB%20Modelling/ER%20Modell.drawio.png)
+![Datenbankmodell](https://github.com/bastiwaterloo/RoboTech/blob/master/DB%20Modelling/Datenbankmodell.PNG)
